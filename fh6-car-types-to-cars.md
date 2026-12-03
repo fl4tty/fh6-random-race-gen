@@ -1,6 +1,6 @@
 # Forza Horizon 6 — Car Types to Cars
 
-38 car types, 667 cars total. Source: forza_horizon_6_car_list.csv (includes Series 5 through Series 7 additions; Forza Edition cars split into their own type; exact-duplicate rows listed once). Cars are sorted by Make, then Model.
+38 car types, 673 cars total. Source: forza_horizon_6_car_list.csv (includes Series 5 through Series 8 additions; Forza Edition cars split into their own type; exact-duplicate rows listed once). Cars are sorted by Make, then Model.
 
 ## Contents
 
@@ -10,9 +10,9 @@
 - [Classic Rally](#classic-rally) (7)
 - [Classic Sports Cars](#classic-sports-cars) (16)
 - [Cult Cars](#cult-cars) (12)
-- [Drift Cars](#drift-cars) (16)
+- [Drift Cars](#drift-cars) (17)
 - [Eclectic Domestics](#eclectic-domestics) (14)
-- [Extreme Track Toys](#extreme-track-toys) (40)
+- [Extreme Track Toys](#extreme-track-toys) (41)
 - [Forza Edition](#forza-edition) (19)
 - [GT Cars](#gt-cars) (6)
 - [Hot Hatch](#hot-hatch) (15)
@@ -23,21 +23,21 @@
 - [Modern Super Saloons](#modern-super-saloons) (32)
 - [Modern Supercars](#modern-supercars) (32)
 - [Offroad](#offroad) (7)
-- [Pickups & 4x4s](#pickups-4x4s) (27)
-- [Rally Monsters](#rally-monsters) (15)
+- [Pickups & 4x4s](#pickups-4x4s) (28)
+- [Rally Monsters](#rally-monsters) (16)
 - [Rare Classics](#rare-classics) (11)
 - [Retro Hot Hatch](#retro-hot-hatch) (15)
 - [Retro Muscle](#retro-muscle) (10)
 - [Retro Racers](#retro-racers) (7)
 - [Retro Rally](#retro-rally) (17)
-- [Retro Sports Cars](#retro-sports-cars) (47)
+- [Retro Sports Cars](#retro-sports-cars) (48)
 - [Retro Super Saloons](#retro-super-saloons) (20)
 - [Retro Supercars](#retro-supercars) (31)
 - [Rods & Customs](#rods-customs) (7)
 - [Sports Utility Heroes](#sports-utility-heroes) (16)
 - [Super GT](#super-gt) (13)
 - [Super Hot Hatch](#super-hot-hatch) (18)
-- [Track Toys](#track-toys) (36)
+- [Track Toys](#track-toys) (37)
 - [UTVs](#utvs) (5)
 - [Unlimited Buggies](#unlimited-buggies) (6)
 - [Unlimited Offroad](#unlimited-offroad) (13)
@@ -132,7 +132,7 @@
 - 1963 Volkswagen Beetle — Class D
 - 1963 Volkswagen Type 2 De Luxe — Class D
 
-## Drift Cars (16)
+## Drift Cars (17)
 
 - 2018 DeBerti Chevrolet Silverado 1500 Drift Truck — Class S1
 - 2019 DeBerti Toyota Tacoma TRD ‘The Performance Truck’ — Class S1
@@ -150,6 +150,7 @@
 - 1989 Formula Drift #98 BMW 325i — Class S1
 - 2009 Formula Drift #99 Mazda RX-8 — Class S1
 - 1974 Mazda #123 Mad Mike 808 Wagon 'FURSTY' — Class S1
+- 1993 Mazda TRMNL Racing RX-7 — Class S1
 
 ## Eclectic Domestics (14)
 
@@ -168,7 +169,7 @@
 - 2017 Toyota JPN Taxi — Class D
 - 1991 Toyota Sera — Class D
 
-## Extreme Track Toys (40)
+## Extreme Track Toys (41)
 
 - 2019 Apollo Intensa Emozione — Class R
 - 2013 Ariel Atom 500 V8 — Class S2
@@ -177,6 +178,7 @@
 - 2017 Aston Martin Vulcan AMR Pro — Class S2
 - 2009 Audi R8 LMS — Class S2
 - 1972 Datsun #269 Attacking the Clock Racing 240Z 'All Carbon Hill Climb Beast' — Class R
+- 1971 Datsun #46 V-Sport 1600 WTAC — Class S2
 - 2010 Ferrari 599XX — Class S2
 - 2012 Ferrari 599XX Evolution — Class S2
 - 1996 Ferrari F50 GT — Class R
@@ -444,7 +446,7 @@
 - 1972 Nissan Patrol — Class D
 - 2018 Porsche Macan LPR Rally Raid — Class B
 
-## Pickups & 4x4s (27)
+## Pickups & 4x4s (28)
 
 - 1972 Chevrolet K-10 Custom — Class D
 - 2020 Chevrolet Silverado LT Trail Boss — Class C
@@ -453,6 +455,7 @@
 - 2023 Ford F-150 Raptor R — Class B
 - 2023 Ford F-150 Raptor R Welcome Pack — Class B
 - 2003 Ford F-150 SVT Lightning — Class C
+- 2011 Ford F-150 SVT Raptor — Class C
 - 1986 Ford F-150 XLT Lariat — Class D
 - 2020 Ford Super Duty F-450 DRW Platinum — Class D
 - 2022 GMC HUMMER EV Pickup — Class A
@@ -474,7 +477,7 @@
 - 2016 Toyota Land Cruiser Arctic Trucks AT37 — Class D
 - 2019 Toyota Tacoma TRD Pro — Class C
 
-## Rally Monsters (15)
+## Rally Monsters (16)
 
 - 1986 Audi #2 Audi Sport Quattro S1 — Class S1
 - 2017 Ford #14 Rahal Letterman Lanigan Racing Fiesta — Class S1
@@ -487,6 +490,7 @@
 - 1984 Opel Manta 400 — Class B
 - 2007 Peugeot 207 Super 2000 — Class A
 - 1985 Porsche #185 959 Prodrive Rally Raid — Class A
+- 1989 Porsche #65 Rothsport Racing 911 'Desert Flyer' — Class A
 - 1987 Porsche 911 Carrera Coupe 'Luftauto 002' — Class B
 - 2023 Porsche 911 Rallye — Class A
 - 2018 Subaru WRX STI ARX Supercar — Class S1
@@ -567,7 +571,7 @@
 - 1994 Toyota Celica GT-Four ST205 — Class C
 - 1989 Volkswagen Rallye Golf — Class C
 
-## Retro Sports Cars (47)
+## Retro Sports Cars (48)
 
 - 2003 Aston Martin DB7 GT — Class B
 - 1995 BMW 850CSi — Class C
@@ -591,6 +595,7 @@
 - 1993 Nissan 240SX — Class D
 - 2003 Nissan Fairlady Z — Class B
 - 1994 Nissan Fairlady Z Version S Twin Turbo — Class C
+- 1996 Nissan NISMO 400R — Class A
 - 1995 Nissan Nismo GT-R LM — Class B
 - 1989 Nissan Silvia K's — Class C
 - 1994 Nissan Silvia K's — Class C
@@ -740,7 +745,7 @@
 - 2021 Volkswagen Golf R — Class B
 - 2022 Volkswagen Golf R — Class B
 
-## Track Toys (36)
+## Track Toys (37)
 
 - 2014 BAC Mono — Class S1
 - 2010 BMW M3 GTS — Class A
@@ -763,6 +768,7 @@
 - 2020 Lamborghini Huracán STO — Class S1
 - 2018 Lotus Exige Cup 430 — Class S1
 - 2017 Mazda MX-5 Cup — Class B
+- 1986 Mazda TRMNL Racing RX-7 — Class D
 - 2018 McLaren 600LT Coupé — Class S1
 - 2021 McLaren 620R — Class S1
 - 2021 McLaren 765LT Coupé — Class S2
