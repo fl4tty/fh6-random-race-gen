@@ -4,13 +4,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A single-page, no-build vanilla JS/HTML/CSS app for Forza Horizon 6 that rolls a random race (car type, class, race type, track), browses cars/tracks, and pins every track on the official FH6 map. `fh6-random-race-gen.html` is the entire app — HTML, CSS and JS all inline in one file, including a large baked-in JSON-like data blob (car list, track list, map pins). There is no package.json, no bundler, no test runner, and no lint config.
+A single-page, no-build vanilla JS/HTML/CSS app for Forza Horizon 6 that rolls a random race (car type, class, race type, track), browses cars/tracks, and pins every track on the official FH6 map. `fh6-random-race-gen.html` is the entire app — HTML, CSS and JS all inline in one file, including a large baked-in JSON-like data blob (car list, track list, map pins). There is no bundler and no lint config. `package.json` exists only to run the Playwright test suite (see below) — it doesn't build or bundle the app itself.
 
 ## Running / testing
 
-There is no build step. Open `fh6-random-race-gen.html` directly in a browser (or via `index.html`, which just redirects to it). To preview changes in this session, use the built-in browser (`preview_start` with the file path) rather than a dev server — there's nothing to serve.
+There is no build step for the app. Open `fh6-random-race-gen.html` directly in a browser (or via `index.html`, which just redirects to it). To preview changes in this session, use the built-in browser (`preview_start` with the file path) rather than a dev server — there's nothing to serve.
 
-There are no automated tests. Verify changes by actually using the app in a browser: roll random races, search for a car, open the Track/Map panes, and check the browser console for errors.
+A Playwright test suite lives in `tests/` (`npm test`, or `npx playwright test`). It serves the repo with a plain `python -m http.server` (see `playwright.config.js`) rather than adding a Node static-server dependency. It covers rolling/locking/clearing a random race, car search, track/map selection, and pin backup — run it before cutting a release. It's a regression net, not a substitute for using the app: still manually check anything the suite doesn't cover (new UI, new data), and watch the browser console for errors.
 
 ## Deployment
 
@@ -53,3 +53,4 @@ User map-pin adjustments are stored in `localStorage` (`PIN_STORE_KEY`), not in 
 - `forza_horizon_6_car_list.csv` — master car data source (`Year,Make,Model,Type,TraditionalType,Class,Country`).
 - `fh6-map.jpg` — official FH6 map image the app displays.
 - `index.html` — redirect shim to `fh6-random-race-gen.html`, deployed alongside it.
+- `tests/`, `playwright.config.js`, `package.json` — the Playwright test suite; not part of the deployed app (see Running / testing above).
