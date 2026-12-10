@@ -1,6 +1,6 @@
 # Forza Horizon 6 — Car Types to Cars
 
-38 car types, 673 cars total. Source: forza_horizon_6_car_list.csv (includes Series 5 through Series 8 additions; Forza Edition cars split into their own type; exact-duplicate rows listed once). Cars are sorted by Make, then Model.
+38 car types, 674 cars total. Source: forza_horizon_6_car_list.csv (includes Series 5 through Series 8 additions; Forza Edition cars split into their own type; exact-duplicate rows listed once). Cars are sorted by Make, then Model.
 
 ## Contents
 
@@ -23,7 +23,7 @@
 - [Modern Super Saloons](#modern-super-saloons) (32)
 - [Modern Supercars](#modern-supercars) (32)
 - [Offroad](#offroad) (7)
-- [Pickups & 4x4s](#pickups-4x4s) (28)
+- [Pickups & 4x4s](#pickups-4x4s) (29)
 - [Rally Monsters](#rally-monsters) (16)
 - [Rare Classics](#rare-classics) (11)
 - [Retro Hot Hatch](#retro-hot-hatch) (15)
@@ -446,7 +446,7 @@
 - 1972 Nissan Patrol — Class D
 - 2018 Porsche Macan LPR Rally Raid — Class B
 
-## Pickups & 4x4s (28)
+## Pickups & 4x4s (29)
 
 - 1972 Chevrolet K-10 Custom — Class D
 - 2020 Chevrolet Silverado LT Trail Boss — Class C
@@ -473,6 +473,7 @@
 - 2024 Ram 1500 TRX — Class B
 - 2022 Rivian R1T — Class A
 - 2019 Toyota 4Runner TRD Pro — Class C
+- 2025 Toyota 4Runner TRD Pro — Class C
 - 1979 Toyota FJ40 — Class D
 - 2016 Toyota Land Cruiser Arctic Trucks AT37 — Class D
 - 2019 Toyota Tacoma TRD Pro — Class C

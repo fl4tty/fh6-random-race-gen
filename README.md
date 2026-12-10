@@ -79,7 +79,7 @@ Your pins are saved in this browser only. Use **Back up pins** to save them to a
 
 Forza Edition cars suit every race type. FH6 itself lets any car enter any race (only class caps apply), so these pairings follow guide recommendations by surface; every car type has at least two race types.
 
-The app has 38 car types, 673 cars, 7 race types and 89 tracks (up to date through Series 8, Nov 2026).
+The app has 38 car types, 674 cars, 7 race types and 89 tracks (up to date through Series 8, Nov 2026).
 
 ## Keeping the data up to date
 
