@@ -11,3 +11,9 @@ __pycache__/
 
 # Map pin backups exported from the race generator
 fh6-*race-gen-pins*.json
+
+# Playwright test suite (tests/ and its config are checked in; tooling output isn't)
+node_modules/
+test-results/
+playwright-report/
+playwright/.cache/
